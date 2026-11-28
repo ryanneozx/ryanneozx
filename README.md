@@ -2,14 +2,13 @@
 
 I'm a Computer Science student at the National University of Singapore, focused on vulnerability research and application security.
 
-My experience includes researching vulnerabilities in Web Browsers, security testing Android applications, and evaluating AI-assisted approaches to vulnerability research. I also build full-stack applications and security automation.
+My experience includes researching vulnerabilities in Web Browsers, Web and Android applications. I also build full-stack applications.
 
 ## 🔬 Security interests
 
-- Browser security
+- Browser Security
 - Vulnerability discovery and exploitation
 - Mobile security and dynamic instrumentation
-- AI-assisted vulnerability research
 
 ## 💻 Projects
 
@@ -50,10 +49,6 @@ A Google Cloud project focused on controlling access to protected resources and 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-## 📖 Public research
-
-I keep my public research focused on patched vulnerabilities and intentionally vulnerable targets.
 
 ## 📫 Connect
 
