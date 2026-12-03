@@ -2,7 +2,7 @@
 
 I'm a Computer Science student at the National University of Singapore, focused on vulnerability research and application security.
 
-My experience includes researching vulnerabilities in Web Browsers, Web and Android applications. I also build full-stack applications.
+My experience includes vulnerability research on web browsers, web applications and Android apps. I also build full-stack applications.
 
 ## 🔬 Security interests
 
@@ -16,7 +16,7 @@ My experience includes researching vulnerabilities in Web Browsers, Web and Andr
 
 A private research project where I review open-source software, validate potential vulnerabilities in isolated environments, and report confirmed findings through coordinated disclosure.
 
-### Super Savers
+### SuperSavers
 
 A full-stack platform built with React and Node.js that collects live prices in parallel using Playwright.
 
@@ -52,4 +52,5 @@ A Google Cloud project focused on controlling access to protected resources and 
 
 ## 📫 Connect
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ryanneozx.vercel.app-000000?style=flat&logo=vercel&logoColor=white)](https://ryanneozx.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ryan_Neo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryan-neo/)
