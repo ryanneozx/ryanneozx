@@ -27,7 +27,7 @@ A full-stack platform built with React and Node.js that collects live prices in 
 
 ### FileRing: Secure Cloud File Storage
 
-A team project: a secure photo and video storage app on Google Cloud. I implemented the access control and logging.
+A secure photo and video storage app on Google Cloud. I implemented the access control and logging.
 
 - Four least-privilege roles, file ownership checks and geolocation-restricted admins
 - Structured Google Cloud Logging with 7-year retention
