@@ -25,12 +25,13 @@ A full-stack platform built with React and Node.js that collects live prices in 
 - Integrated Gemini for search suggestions
 - Added fallbacks and caching to reduce unnecessary API calls
 
-### Cloud Access Control and Audit Logging
+### FileRing: Secure Cloud File Storage
 
-A Google Cloud project focused on controlling access to protected resources and maintaining an auditable record of activity.
+A team project: a secure photo and video storage app on Google Cloud. I implemented the access control and logging.
 
-- Implemented access controls for protected resources
-- Configured cloud logging for security monitoring and auditing
+- Four least-privilege roles, file ownership checks and geolocation-restricted admins
+- Structured Google Cloud Logging with 7-year retention
+- Alerts and a monitoring dashboard
 
 ## 🧰 Languages and selected technologies
 
@@ -52,5 +53,4 @@ A Google Cloud project focused on controlling access to protected resources and 
 
 ## 📫 Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ryanneozx.vercel.app-000000?style=flat&logo=vercel&logoColor=white)](https://ryanneozx.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ryan_Neo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryan-neo/)
